@@ -1,0 +1,2 @@
+Welcome to the MINIProject wiki!
+To open this file, you will need to set up Eclipse. Eclipse is an integrated development environment (IDE) widely used by developers for various programming languages. Here are the steps to set up Eclipse
